@@ -1,4 +1,4 @@
-# AUREL — AI WhatsApp Sales & Order Assistant (E-commerce)
+# WhatsApp AI Assistant for E-commerce Businesses
 
 An n8n workflow that turns a WhatsApp number into a 24/7 sales and order assistant for an online store. Built by **Hafiz Muzzammil** (Innovexa Digital) as his own project.
 
@@ -30,7 +30,7 @@ An n8n workflow that turns a WhatsApp number into a 24/7 sales and order assista
 
 ## Setup
 
-1. **Import** `aurel-whatsapp-assistant.json` into n8n (Workflows → Import from File). It imports inactive.
+1. **Import** `whatsapp-ai-assistant.json` into n8n (Workflows → Import from File). It imports inactive.
 2. **Create and select credentials** on the nodes that need them:
    - WhatsApp Cloud API (Meta) — send nodes
    - WhatsApp Trigger — incoming messages
